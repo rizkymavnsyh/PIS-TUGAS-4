@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Recruitment_CandidateManagement</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>74e8588d-d19b-4d2c-ba14-00fb2da38346</testCaseGuid>
+</TestCaseEntity>
